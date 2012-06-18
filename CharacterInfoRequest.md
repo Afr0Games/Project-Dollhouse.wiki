@@ -5,7 +5,7 @@
 **ID:** 0x05, byte  
 **EncrypteddataLength:** Length of encrypted data - including packetheader, byte  
 **DecrypteddataLength:** Length of data when decrypted - not including packetheader, byte  
-**TimestampLength:** Length of timestamp, byte (encrypted)
+**TimestampLength:** Length of timestamp, byte (encrypted)  
 **Timestamp:** Timestamp, array of ASCII chars (byte) (encrypted)  
 
 
