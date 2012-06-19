@@ -7,5 +7,5 @@
 **UnencryptedLength:** Length of the data when decrypted, not including the packet's header, byte  
 **Username:** The name of the user's account, pascalstring
 **Timestamp:** Timestamp of when this character was created, pascalstring
-**Name:** Name of this character, pascalstring
+**Name:** Name of this character, pascalstring  
 **Sex:** Sex of this character, pascalstring
