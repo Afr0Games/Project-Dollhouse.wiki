@@ -5,4 +5,5 @@ Welcome to the Project-Dollhouse wiki!
 * [LoginFailResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-LoginFailResponse)  
 * [InitLoginNotify](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-InitLoginNotify)  
 * [CharacterInfoRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoRequest)  
+* [CharacterInfoResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoResponse)  
 * [Encryption](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-Encryption)
