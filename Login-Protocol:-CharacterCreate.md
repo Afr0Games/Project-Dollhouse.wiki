@@ -2,9 +2,9 @@
   
 **Description:** Sent by client when user created a sim/character.  
   
-**ID:** 0x06, byte  
-**PacketLength:** Length of the packet, including the header (3 bytes), byte  
-**UnencryptedLength:** Length of the data when decrypted, not including the packet's header, byte  
+**ID:** 0x07, byte  
+**PacketLength:** Length of the packet, including the header (3 bytes), ushort 
+**UnencryptedLength:** Length of the data when decrypted, not including the packet's header, ushort  
 **Username:** The name of the user's account, pascalstring  
 **Timestamp:** Timestamp of when this character was created, pascalstring  
 **Name:** Name of this character, pascalstring  
