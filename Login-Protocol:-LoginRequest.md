@@ -5,7 +5,7 @@
 **Description:** First packet sent by client to loginserver.  
   
 **ID:** 0x00, byte  
-**PacketLength:** Length of packet (1 byte for ID, 1 byte for length, variable, 4 bytes for client's version), byte  
+**PacketLength:** Length of packet (1 byte for ID, 1 byte for length, variable, 4 bytes for client's version), ushort  
 **UsernameLength:** Length of username, byte  
 **Username:** Username, array of ASCII chars (byte)  
 **HashLength:** Length of hash, byte  
