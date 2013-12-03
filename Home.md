@@ -4,8 +4,10 @@ Welcome to the Project-Dollhouse wiki!
 * [LoginRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-LoginRequest)  
 * [LoginFailResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-LoginFailResponse)  
 * [InitLoginNotify](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-InitLoginNotify)  
-* [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterCreate)  
 * [CharacterInfoRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoRequest)  
 * [CharacterInfoResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoResponse)  
 * [CityInfoResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CityInfoResponse)  
 * [Encryption](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-Encryption)
+
+## Character creation
+* [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterCreate)  
