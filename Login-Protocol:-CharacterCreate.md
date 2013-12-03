@@ -9,10 +9,7 @@
 **Username:** The name of the user's account, pascalstring  
 **Timestamp:** Timestamp of when this character was created, pascalstring  
 **Name:** Name of this character, pascalstring  
-**Sex:** Sex of this character, pascalstring
-
-**Description:** Description of this character, pascalstring
-
-**HeadOutfitID:** OutfitID of head, unsigned int64
-
-**BodyOutfitID:** OutfitID of body, unsigned int64
+**Sex:** Sex of this character, pascalstring  
+**Description:** Description of this character, pascalstring  
+**HeadOutfitID:** OutfitID of head, unsigned int64  
+**BodyOutfitID:** OutfitID of body, unsigned int64  
