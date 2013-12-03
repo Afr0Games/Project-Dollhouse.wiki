@@ -12,5 +12,7 @@
 **Sex:** Sex of this character, pascalstring
 
 **Description:** Description of this character, pascalstring
+
 **HeadOutfitID:** OutfitID of head, unsigned int64
+
 **BodyOutfitID:** OutfitID of body, unsigned int64
