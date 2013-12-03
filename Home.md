@@ -7,7 +7,7 @@ Welcome to the Project-Dollhouse wiki!
 * [CharacterInfoRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoRequest)  
 * [CharacterInfoResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterInfoResponse)  
 * [CityInfoResponse](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CityInfoResponse)  
-* [Encryption](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-Encryption)  
+* [Encryption](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-Encryption)    
 ## Character creation
 * [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterCreate)  
 * [CharacterCreateResponse](https://github.com/Afr0/Project-Dollhouse/wiki/CharacterCreateResponse)  
