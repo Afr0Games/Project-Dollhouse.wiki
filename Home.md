@@ -12,3 +12,4 @@ Welcome to the Project-Dollhouse wiki!
 ## Character creation
 * [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterCreate)  
 * [CharacterCreateResponse](https://github.com/Afr0/Project-Dollhouse/wiki/CharacterCreateResponse)  
+* [ClientToken](https://github.com/Afr0/Project-Dollhouse/wiki/ClientToken)  
