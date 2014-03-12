@@ -11,7 +11,7 @@ Welcome to the Project-Dollhouse wiki!
 * [Encryption](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-Encryption)  
 
 ## Character creation
-* [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-CharacterCreate)  
+* [CharacterCreate](https://github.com/Afr0/Project-Dollhouse/wiki/CharacterCreate)  
 * [CharacterCreateResponse](https://github.com/Afr0/Project-Dollhouse/wiki/CharacterCreateResponse)  
 * [ClientToken](https://github.com/Afr0/Project-Dollhouse/wiki/ClientToken)  
 
