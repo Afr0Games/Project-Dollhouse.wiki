@@ -16,4 +16,4 @@ Welcome to the Project-Dollhouse wiki!
 * [ClientToken](https://github.com/Afr0/Project-Dollhouse/wiki/ClientToken)  
 
 ## City protocol
-* [CityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/CityTokenRequest)  
+* [CCityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/CityTokenRequest)  
