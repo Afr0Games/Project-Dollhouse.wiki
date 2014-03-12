@@ -7,5 +7,5 @@
 
 **UnencryptedLength:** Length of the data when decrypted, not including the packet's header, ushort  
 **Username:** The name of the user's account, pascalstring  
-**CityID:** The selected cityserver's unique ID, pascalstring  
-**CharacterID:** Unique ID of transferring character, pascalstring  
+**CityGUID:** The selected cityserver's unique ID, pascalstring  
+**CharacterGUID:** Unique ID of transferring character, pascalstring  
