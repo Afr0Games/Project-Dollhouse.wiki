@@ -1,4 +1,5 @@
 Welcome to the Project-Dollhouse wiki!  
+Developers, please take a look at [coding standards!](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
   
 ## Login Protocol  
 * [LoginRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-LoginRequest)  
