@@ -1,5 +1,5 @@
 Welcome to the Project-Dollhouse wiki!  
-Developers, please take a look at [coding standards!](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
+Developers, please take a look at [coding standards and](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards) [the threading cookbook!](https://github.com/Afr0/Project-Dollhouse/wiki/Threading-cookbook)
   
 ## Login Protocol  
 * [LoginRequest](https://github.com/Afr0/Project-Dollhouse/wiki/Login-Protocol:-LoginRequest)  
