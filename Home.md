@@ -3,6 +3,9 @@
 * [Coding standards](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
 * [The threading cookbook!](https://github.com/Afr0/Project-Dollhouse/wiki/Threading-cookbook)
 * [Best practices](https://github.com/Afr0Games/Project-Dollhouse/wiki/Best-practices)
+
+### Up for grabs
+It's important to take care as many bugs or enhancements as possible. They may be not game breaking but it does lead to more stable and functional experience for the end user (and us). If you're new to the project and wish to get familiar with the code, then check out what's [up for grabs](https://github.com/Afr0Games/Project-Dollhouse/labels/up%20for%20grabs).
   
 ## PD Protocol
 ### Login Protocol  
