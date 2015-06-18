@@ -3,7 +3,7 @@
 * [Coding standards](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
 * [The threading cookbook!](https://github.com/Afr0/Project-Dollhouse/wiki/Threading-cookbook)
 * [Best practices](https://github.com/Afr0Games/Project-Dollhouse/wiki/Best-practices)
-* [You're first pull request](https://github.com/Afr0Games/Project-Dollhouse/wiki/You're-first-pull-request)
+* [Your first pull request](https://github.com/Afr0Games/Project-Dollhouse/wiki/You're-first-pull-request)
 * [Code Documention](https://digitaldollhouse.github.io/PDDoc/)
 
 ### Up for grabs
