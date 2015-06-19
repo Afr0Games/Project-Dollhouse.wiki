@@ -1,13 +1,16 @@
 ## Getting started
 * [Contributing](https://github.com/Afr0Games/Project-Dollhouse/wiki/Contributing)
+* [Pull Requests and the Review Process](https://github.com/Afr0Games/Project-Dollhouse/wiki/Pull-requests)
+* [Simantics, The Sims and HIT: A Primer](https://github.com/Afr0Games/Project-Dollhouse/wiki/The-Sims)
 * [Coding standards](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
 * [The threading cookbook!](https://github.com/Afr0/Project-Dollhouse/wiki/Threading-cookbook)
 * [Best practices](https://github.com/Afr0Games/Project-Dollhouse/wiki/Best-practices)
-* [Your first pull request](https://github.com/Afr0Games/Project-Dollhouse/wiki/You're-first-pull-request)
 * [Code Documention](https://digitaldollhouse.github.io/PDDoc/)
 
-### Up for grabs
-It's important to take care as many bugs or enhancements as possible. They may be not game breaking but it does lead to more stable and functional experience for the end user (and us). If you're new to the project and wish to get familiar with the code, then check out what's [up for grabs](https://github.com/Afr0Games/Project-Dollhouse/labels/up%20for%20grabs).
+### Issues good for new contributors
+Certain issues in our tracker may have been identified with the "good for new contributors" tag. This issues tend to be rather easy to fix, low priority and do not require much prior knowledge of the project to fix seamlessly - without causing regressions, requiring redesign or introducing new bugs into the engine. These issues generally haven't been picked up by our team because of either higher priority issues or features taking our interest, but that doesn't mean that they aren't important! They'll need to be dealt with eventually, so if you want to get into working on Project Dollhouse, these issues are the place to start. :)
+
+[Click for a list of all issues marked "good for new contributors"](https://github.com/Afr0Games/Project-Dollhouse/labels/good%20for%20new%20contributors).
   
 ## PD Protocol
 ### Login Protocol  
@@ -30,4 +33,4 @@ It's important to take care as many bugs or enhancements as possible. They may b
 * [LoginCityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/LoginCityTokenRequest)  
 
 ## BASS.Net
-For the moment, Project Dollhouse still relies on BASS.Net for certain audio operations. The licence [forbids](https://github.com/Afr0Games/Project-Dollhouse/issues/100) including it in our repositories. Until we've fully moved away from this API, we can only [link you to it](http://www.un4seen.com/filez/4/Bass24.Net.zip).
+For the moment, Project Dollhouse still relies on BASS.Net for ingame music playback. The licence [forbids](https://github.com/Afr0Games/Project-Dollhouse/issues/100) including it in our repositories. Until we've fully moved away from this API, we can only [link you to it](http://www.un4seen.com/filez/4/Bass24.Net.zip).
