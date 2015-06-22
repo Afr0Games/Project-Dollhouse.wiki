@@ -7,6 +7,12 @@
 * [Best practices](https://github.com/Afr0Games/Project-Dollhouse/wiki/Best-practices)
 * [Code Documention](https://digitaldollhouse.github.io/PDDoc/)
 
+### Prerequisites
+* Visual Studio 2010 Express or Pro
+* [MonoGame 3.2](http://www.monogame.net/2014/04/07/monogame-3-2/)
+* [Bass.NET](http://www.un4seen.com/filez/4/Bass24.Net.zip)
+* [Windows Phone SDK 7.1](http://go.microsoft.com/fwlink/?LinkID=226694) and [7.1.1](http://www.microsoft.com/en-us/download/details.aspx?id=29233) for the Content Manager
+
 ### Issues good for new contributors
 Certain issues in our tracker may have been identified with the "good for new contributors" tag. This issues tend to be rather easy to fix, low priority and do not require much prior knowledge of the project to fix seamlessly - without causing regressions, requiring redesign or introducing new bugs into the engine. These issues generally haven't been picked up by our team because of either higher priority issues or features taking our interest, but that doesn't mean that they aren't important! They'll need to be dealt with eventually, so if you want to get into working on Project Dollhouse, these issues are the place to start. :)
 
@@ -33,4 +39,4 @@ Certain issues in our tracker may have been identified with the "good for new co
 * [LoginCityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/LoginCityTokenRequest)  
 
 ## BASS.Net
-For the moment, Project Dollhouse still relies on BASS.Net for ingame music playback. The licence [forbids](https://github.com/Afr0Games/Project-Dollhouse/issues/100) including it in our repositories. Until we've fully moved away from this API, we can only [link you to it](http://www.un4seen.com/filez/4/Bass24.Net.zip).
+For the moment, Project Dollhouse still relies on BASS.Net for ingame music playback. The licence [forbids](https://github.com/Afr0Games/Project-Dollhouse/issues/100) including it in our repositories. Until we've fully moved away from this API, we can only link you to it.
