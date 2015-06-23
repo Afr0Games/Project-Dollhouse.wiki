@@ -8,7 +8,7 @@
 * [Code Documention](https://digitaldollhouse.github.io/PDDoc/)
 
 ### Issues good for new contributors
-Certain issues in our tracker may have been identified with the "good for new contributors" tag. This issues tend to be rather easy to fix, low priority and do not require much prior knowledge of the project to fix seamlessly  without causing regressions, requiring redesign or introducing new bugs into the engine. These issues generally haven't been picked up by our team because of either higher priority issues or features taking our interest, but that doesn't mean that they aren't important! They'll need to be dealt with eventually, so if you want to get into working on Project Dollhouse, these issues are the place to start. :)
+Certain issues in our tracker may have been identified with the "good for new contributors" tag. This issues tend to be rather easy to fix, low priority and do not require much prior knowledge of the project to fix seamlessly -   without causing regressions, requiring redesign or introducing new bugs into the engine. These issues generally haven't been picked up by our team because of either higher priority issues or features taking our interest, but that doesn't mean that they aren't important! They'll need to be dealt with eventually, so if you want to get into working on Project Dollhouse, these issues are the place to start. :)
 
 [Click for a list of all issues marked "good for new contributors"](https://github.com/Afr0Games/Project-Dollhouse/labels/good%20for%20new%20contributors).
  
