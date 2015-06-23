@@ -22,6 +22,3 @@ Certain issues in our tracker may have been identified with the "good for new co
 ### City protocol
 * [ClientCityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/ClientCityTokenRequest)  
 * [LoginCityTokenRequest] (https://github.com/Afr0/Project-Dollhouse/wiki/LoginCityTokenRequest)  
-
-## BASS.Net
-For the moment, Project Dollhouse still relies on BASS.Net for ingame music playback. The licence [forbids](https://github.com/Afr0Games/Project-Dollhouse/issues/100) including it in our repositories. Until we've fully moved away from this API, we can only link you to it.
