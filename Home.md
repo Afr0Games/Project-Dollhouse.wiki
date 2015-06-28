@@ -1,6 +1,5 @@
 ## Getting started
 * [Contributing](https://github.com/Afr0Games/Project-Dollhouse/wiki/Contributing)
-* [Pull Requests and the Review Process](https://github.com/Afr0Games/Project-Dollhouse/wiki/Pull-requests)
 * [Coding standards](https://github.com/Afr0/Project-Dollhouse/wiki/Coding-standards)
 * [The threading cookbook!](https://github.com/Afr0/Project-Dollhouse/wiki/Threading-cookbook)
 
